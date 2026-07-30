@@ -106,6 +106,34 @@
     <string name="settings_deployment_with_pause">Deploy operators while paused</string>
     <string name="settings_deployment_with_pause_tip">Hold ESC to pause the game while deploying operators for higher precision. Disable if ESC injection misbehaves or some operators are not placed correctly; deployment will fall back to plain swipe</string>
     <string name="settings_force_fullscreen_on_virtual_display">Force FULLSCREEN mode</string>
+    <!-- Scheduled wake + unlock -->
+    <string name="settings_wake_schedule_section">Scheduled wake &amp; unlock</string>
+    <string name="settings_wake_schedule_editor_title">Scheduled wake &amp; unlock</string>
+    <string name="settings_wake_status_enabled">Enabled</string>
+    <string name="settings_wake_status_disabled">Disabled</string>
+    <string name="settings_wake_schedule_section_desc">Wake and unlock the device at specified times; handy for timed foreground automation</string>
+    <string name="settings_wake_schedule_enabled">Enable scheduled wake</string>
+    <string name="settings_wake_schedule_times">Wake times</string>
+    <string name="settings_wake_schedule_times_hint">HH:mm comma-separated, e.g. 07:30,12:00,19:00</string>
+    <string name="settings_wake_unlock_type">Unlock method</string>
+    <string name="settings_wake_unlock_type_swipe">Swipe up (no lock)</string>
+    <string name="settings_wake_unlock_type_pin">PIN</string>
+    <string name="settings_wake_unlock_type_password">Password</string>
+    <string name="settings_wake_unlock_type_keyguard">Force dismiss keyguard</string>
+    <string name="settings_wake_credential">PIN / Password</string>
+    <string name="settings_wake_credential_hint">Enter unlock PIN or password</string>
+    <string name="settings_wake_auto_sleep">Auto sleep after wake</string>
+    <string name="settings_wake_auto_sleep_desc">Sleep the screen %1$d s after unlock if idle (0 = disabled)</string>
+    <string name="settings_wake_test_button">Test now</string>
+    <string name="settings_wake_test_running">Running wake sequence…</string>
+    <string name="settings_wake_test_ok">Wake + unlock succeeded</string>
+    <string name="settings_wake_test_fail">Wake / unlock failed: %1$s</string>
+    <string name="settings_wake_test_hint">The test runs Sleep → Lock → Wake → Unlock in sequence. Set a system PIN / password lock first (and make sure "Power button instantly locks" is enabled) to fully verify the unlock flow.</string>
+    <string name="settings_wake_need_root">Requires Root or Shizuku backend</string>
+    <string name="settings_wake_need_root_dialog_title">Root backend required</string>
+    <string name="settings_wake_need_root_dialog_message">"Scheduled wake &amp; unlock" relies on the elevated process to run shell commands; only the Root backend is reliable.\n\nShizuku runs as shell uid and can do KEYCODE_WAKEUP / input swipe / input text, but:\n• svc keyguard disable is blocked by SELinux\n• Some ROMs reject shell input injection while the screen is locked\n• After reboot Shizuku needs manual authorization, so the alarm may fire before it is ready\n\nPlease switch to Root mode under "Startup backend" before enabling this feature.</string>
+    <string name="settings_wake_need_root_disabled">Not available with current backend</string>
+    <string name="settings_wake_invalid_time">Invalid time format, ignored</string>
     <string name="settings_drift_auto_repin_enabled">Auto-repin drifted game</string>
     <string name="settings_drift_auto_repin_enabled_desc">Some ROMs (e.g. Samsung One UI, Bilibili U8 SDK) move the game back to the main display during launch or SDK login. When enabled, AppWatchdog waits a grace period before repinning, avoiding repeated repins that interrupt login</string>
     <string name="settings_drift_auto_repin_delay_sec">Repin delay</string>
