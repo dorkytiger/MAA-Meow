@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="app_name">MaaMeow</string>
     <string name="volume_key_service_description">Double-tap volume down to toggle the control panel</string>
     <string name="accessibility_helper_service_description">Accessibility helper: double-tap volume down to toggle the control panel</string>
@@ -391,7 +391,6 @@
     <!-- background task: toast -->
     <string name="bg_toast_service_died">MaaService terminated unexpectedly. Please try restarting</string>
     <string name="bg_toast_app_died">Game process is not running or was killed unexpectedly</string>
-    <string name="bg_toast_display_drift">Game left the virtual display and could not be moved back. Try enabling "Force FULLSCREEN mode"</string>
 
     <!-- task action buttons -->
     <string name="task_btn_start">Start Task</string>
